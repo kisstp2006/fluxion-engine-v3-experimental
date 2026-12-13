@@ -1,0 +1,67 @@
+{
+  // Language version of C3.
+  "langrev": "1",
+  // Warnings used for all targets.
+  "warnings": [ "no-unused" ],
+  // Directories where C3 library files may be found.
+  "dependency-search-paths": [ "lib" ],
+  // Libraries to use for all targets.
+  "dependencies": [ ],
+  // Authors, optionally with email.
+  "authors": [ "Kiss Tibor Péter <kisstp2006@gmail.com>" ],
+  // Version using semantic versioning.
+  "version": "0.0.1",
+  // Engine sources are grouped by layer. Dependency repositories remain
+  // separate under deps/.
+  "sources": [
+    "Code/Engine/**",
+    "Code/EnginePlugins/**",
+    "../fluxion-audio/Code/EnginePlugins/Audio/C3/fluxion_audio.c3",
+    "../fluxion-ecs/Code/Core/World/C3/fluxion_ecs.c3",
+    "../fluxion-font/Code/RendererCore/Fonts/C3/fluxion_font.c3",
+    "../fluxion-graph/Code/Core/Graph/C3/fluxion_graph.c3",
+    "../fluxion-id/Code/Foundation/Ids/C3/fluxion_id.c3",
+    "../fluxion-image/Code/Foundation/Image/C3/fluxion_image.c3",
+    "../fluxion-import/Code/EnginePlugins/Import/C3/fluxion_import.c3",
+    "../fluxion-math/Code/Foundation/Math/C3/fluxion_math.c3",
+    "../fluxion-physics/Code/EnginePlugins/Physics2D/C3/fluxion_physics.c3",
+    "../fluxion-physics3d/Code/EnginePlugins/Physics3D/C3/fluxion_physics3d.c3",
+    "../fluxion-platform/Code/Foundation/Platform/C3/fluxion_platform.c3",
+    "../fluxion-reflect/Code/Foundation/Reflection/C3/fluxion_reflect.c3",
+    "../fluxion-rhi/Code/RendererRHI/C3/fluxion_rhi.c3",
+    "../fluxion-scripting/Code/Core/Scripting/C3/fluxion_scripting.c3",
+    "../fluxion-shader/Code/ShaderCompiler/C3/fluxion_shader.c3",
+    "../fluxion-smooth/Code/RendererCore/Smooth/C3/fluxion_smooth.c3",
+    "../fluxion-ui/Code/RendererCore/UI/C3/fluxion_ui.c3",
+    "../fluxion-vfs/Code/Foundation/FileSystem/C3/fluxion_vfs.c3"
+  ],
+  // Test sources compiled for all targets.
+  "test-sources": [ "Code/UnitTests/**" ],
+  // C sources if the project also compiles C sources
+  // relative to the project file.
+  // "c-sources": [ "csource/**" ],
+  // Include directories for C sources relative to the project file.
+  // "c-include-dirs": [ "csource/include" ],
+  // Build location, relative to project file.
+  "build-dir": "build",
+  // Output location, relative to project file.
+  "output": "build",
+  // Architecture and OS target.
+  // You can use 'c3c --list-targets' to list all valid targets.
+  // "target": "windows-x64",
+  // Targets.
+  "targets": {
+    "fluxion-engine-v3-experimental": {
+      // Executable or library.
+      "type": "executable",
+      // Additional libraries, sources
+      // and overrides of global settings here.
+    },
+  },
+  // Global settings.
+  // CPU name, used for optimizations in the LLVM backend.
+  "cpu": "generic",
+  // Optimization: "O0", "O1", "O2", "O3", "O4", "O5", "Os", "Oz".
+  "opt": "O0"
+  // See resources/examples/project_all_settings.json and 'c3c --list-project-properties' to see more properties.
+}
